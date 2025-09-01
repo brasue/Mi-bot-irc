@@ -1,0 +1,154 @@
+=head2 Thu Aug 28 19:38:17 2025: C<Module> L<local::lib|local::lib>
+
+=over 4
+
+=item *
+
+C<installed into: /data/data/com.termux/files/home/perl5/lib/perl5>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 2.000029>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Thu Aug 28 19:38:46 2025: C<Module> L<File::Slurp|File::Slurp>
+
+=over 4
+
+=item *
+
+C<installed into: /data/data/com.termux/files/home/perl5/lib/perl5>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 9999.32>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Thu Aug 28 19:48:56 2025: C<Module> L<JSON|JSON>
+
+=over 4
+
+=item *
+
+C<installed into: /data/data/com.termux/files/home/perl5/lib/perl5>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 4.10>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Thu Aug 28 19:49:07 2025: C<Module> L<Canary::Stability|Canary::Stability>
+
+=over 4
+
+=item *
+
+C<installed into: /data/data/com.termux/files/home/perl5/lib/perl5>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 2013>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Thu Aug 28 19:49:17 2025: C<Module> L<common::sense|common::sense>
+
+=over 4
+
+=item *
+
+C<installed into: /data/data/com.termux/files/home/perl5/lib/perl5>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 3.75>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Thu Aug 28 19:49:24 2025: C<Module> L<Types::Serialiser|Types::Serialiser>
+
+=over 4
+
+=item *
+
+C<installed into: /data/data/com.termux/files/home/perl5/lib/perl5>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 1.01>
+
+=item *
+
+C<EXE_FILES: >
+
+=back
+
+=head2 Thu Aug 28 19:49:43 2025: C<Module> L<JSON::XS|JSON::XS>
+
+=over 4
+
+=item *
+
+C<installed into: /data/data/com.termux/files/home/perl5/lib/perl5>
+
+=item *
+
+C<LINKTYPE: dynamic>
+
+=item *
+
+C<VERSION: 4.03>
+
+=item *
+
+C<EXE_FILES: bin/json_xs>
+
+=back
+

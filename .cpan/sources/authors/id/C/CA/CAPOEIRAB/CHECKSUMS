@@ -1,0 +1,769 @@
+0&&<<''; # this PGP-signed message is also valid perl
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+# CHECKSUMS file written on Wed May  1 00:52:21 2024 GMT by CPAN::Checksums (v2.14)
+$cksum = {
+  'Alien-Sodium-2.000.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '49e7d816a4767f3dad7503cadf9a15b2',
+    'mtime' => '2020-08-07',
+    'sha256' => '77fe59905a0eb605f2ad8c9d0ff6e857df4a49605aafafbf0613c55c7e34c0d4',
+    'size' => 4022
+  },
+  'Alien-Sodium-2.000.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'adcac5a371d11035fb278909b7388be3',
+    'md5-ungz' => 'a7e4736329802883c59bae9233b1a7bd',
+    'mtime' => '2020-08-07',
+    'sha256' => '208e3b3ae11286ca123bf8ac6c9d5aa6ae0508a6592dcd6b3277d0fcf64f382e',
+    'sha256-ungz' => '6ceae26991343b12eeb0839e7f50b5f97b1ce95477dfa8b5f8ff939f193dd3f2',
+    'size' => 17027
+  },
+  'Alien-libuv-1.014.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'a78359c03373e13dcec20ca756524018',
+    'mtime' => '2020-07-16',
+    'sha256' => '8eab2552bab6bf5eeeaf543e318f60afa2091fcfffb50d834b380a859a3692cb',
+    'size' => 23047
+  },
+  'Alien-libuv-1.014.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'a1ddfca0ae8086f22308ec41e121bb21',
+    'md5-ungz' => '5cc8522a5b54d2a94b4912fc784ba892',
+    'mtime' => '2020-07-16',
+    'sha256' => '827af7907f64ceaa62ccb32f5156b44818e1ca4311ed89c3dc2f3adce5709e8e',
+    'sha256-ungz' => '48ddde6e4093ae38bf9ac42eccb9e37cfe47dd8187eb8884ce0d8881e8906069',
+    'size' => 25179
+  },
+  'CPAN-Index-API-0.008.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '2bf84bbb54f655f9b92cfeebc8af9caf',
+    'mtime' => '2019-04-13',
+    'sha256' => '80f9bcd09a4c8324c35c75234f8826be2ab42c4d2997319da92d71a54f099928',
+    'size' => 20348
+  },
+  'CPAN-Index-API-0.008.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'ab8bcc36bded371ebbca19b03d72df1a',
+    'md5-ungz' => '83625fd0886483ba4ff9017eff55a388',
+    'mtime' => '2019-04-13',
+    'sha256' => '0310e4b6534dd3387b7474f628bc2a299e90adca8306437349b4a3f99a12f8d9',
+    'sha256-ungz' => '341c5415f6633b8d54843f25dc8f06ff3123b73c8bc0fef8d42bcbfbca33fe0f',
+    'size' => 32196
+  },
+  'Digest-Bcrypt-1.209.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '241b810bd6a5ab2d64270f16a4031e37',
+    'mtime' => '2017-03-25',
+    'sha256' => 'be4b332183de42859ee1a74171c4416988c14904e89021e4f9b93d376f982ff5',
+    'size' => 18155
+  },
+  'Digest-Bcrypt-1.209.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'b03529a1cfc31c04a66d7736b4ca4003',
+    'md5-ungz' => '16013afba6804660a3a36fb8d02f7394',
+    'mtime' => '2017-03-25',
+    'sha256' => '78450a29538fea87bb831483b7a6897892865b0f7e6c0a506b7f8496f229b30c',
+    'sha256-ungz' => '74974eefb5d122ca684f3ef59335a725e03a13df1d226862a349b2e54eb6bd4b',
+    'size' => 27121
+  },
+  'Digest-Bcrypt-1.210.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'd69d1afb9480d3e2ed439166eeae78ab',
+    'mtime' => '2022-01-10',
+    'sha256' => '1da2dd3151284f628254d7ef3ae8b7464eabf45eed7c36d6aa138e81404058a2',
+    'size' => 2835
+  },
+  'Digest-Bcrypt-1.210.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '0b1e8b945c71f3c7057bce735a8d1e94',
+    'md5-ungz' => '3749464c8ba62002b01d7a8257eb002d',
+    'mtime' => '2022-01-10',
+    'sha256' => '7c451580c41b21a42612bf3caae602475c4ee5122d75e5d3e5fb7ccaa2d36887',
+    'sha256-ungz' => '677bc5e9221ef28cd5dd140ba1f424ce69f1a590ed161a828600bbf2377ead70',
+    'size' => 24687
+  },
+  'Digest-Bcrypt-1.211.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'c364d2af12062c09aa72c4472480e138',
+    'mtime' => '2022-01-12',
+    'sha256' => 'eb96690c45f1d5aae166ded5414b7ace59539f7c76da623d6e2a75a063df782c',
+    'size' => 2835
+  },
+  'Digest-Bcrypt-1.211.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '3a56f74f2a06fb7ebddae06747c7c1b8',
+    'md5-ungz' => '058a62f9db0a4918ea67468aebadf49a',
+    'mtime' => '2022-01-12',
+    'sha256' => 'adffc8efe4ed96d8d4d09c0134b9c704af4a0adcb4539b2598fdd3c09a157303',
+    'sha256-ungz' => '2c1535cfdfc0733183a87a26eda553eba90a314609d419eb27493238f9f8360e',
+    'size' => 25148
+  },
+  'Digest-Bcrypt-1.212.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '20a6a7ab5d738868577aaa4f6db119da',
+    'mtime' => '2022-01-16',
+    'sha256' => 'e4cea958788f259f2bc92c998a28e108d718eb6f789977485faf310d7e4266b8',
+    'size' => 2835
+  },
+  'Digest-Bcrypt-1.212.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'ca4719c83d2b28520d0ad9c70af06684',
+    'md5-ungz' => '5ecc61cb06659fba4cb60522b7f57098',
+    'mtime' => '2022-01-16',
+    'sha256' => 'c62bb73e28b8dd537770b19df48432a2d053690f71b0e5fbb43b108347b3d07b',
+    'sha256-ungz' => 'fb7775f34ba9cac69488e54db7640cedd16d92311d3eca2d357119e568fa782f',
+    'size' => 25193
+  },
+  'Exceptions-0.103.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'af2a950f0d29e3596139d1772f83c061',
+    'mtime' => '2018-10-15',
+    'sha256' => 'bdb9d7175f00702b07e87c97559f0bfdc71940b3420e31d79ebd3fc891c1298c',
+    'size' => 20729
+  },
+  'Exceptions-0.103.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '4379dd2e30842caae2f2eb814b0800d1',
+    'md5-ungz' => '6c4cfb8753090d6b694a46067adcfe2f',
+    'mtime' => '2018-10-15',
+    'sha256' => '60da6583b0a642121b4bd823e61effbb7874016b4cf7957a643ec4b864825510',
+    'sha256-ungz' => '7109e63de033178f7baec85d69ec55590c80bfcd65f827117ff73c57e2af3d4b',
+    'size' => 21202
+  },
+  'File-Slurp-9999.32.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '04caa9de173751d492d1aa4c9c9841e0',
+    'mtime' => '2020-07-01',
+    'sha256' => '54537271fb732570957057093616fdad12433305b4f5c1bdc10182dd0a2f2108',
+    'size' => 2265
+  },
+  'File-Slurp-9999.32.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'a10ddfcbe153fc8d0076936ee83b98ed',
+    'md5-ungz' => '700c9a6df2aa541a573f3bcd177a1e02',
+    'mtime' => '2020-07-01',
+    'sha256' => '4c3c21992a9d42be3a79dd74a3c83d27d38057269d65509a2f555ea0fb2bc5b0',
+    'sha256-ungz' => 'd785b0d14a0e636fb74022acca9b75b239e722470b8af819c4ac9977082c9a25',
+    'size' => 34574
+  },
+  'HTML-Parser-3.73.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '73d18b4a6f8d8be04a63fe60ddce83ca',
+    'mtime' => '2020-08-25',
+    'sha256' => '7f495a8fda15de01211f93bf710869b2feabc7e4e15017d5bba380e708411cda',
+    'size' => 1253
+  },
+  'HTML-Parser-3.73.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '468dad15a2c1416da9ece844e86aa328',
+    'md5-ungz' => '91efcbc3d6598e4f84692c5e5a58dc29',
+    'mtime' => '2020-08-25',
+    'sha256' => '85f05d944e166b8c5913db54779802eb38f4bbefb89a1730401ef06eb9ad8e69',
+    'sha256-ungz' => '0a6bdc0df916621fc860ff99450630875251e11258fa022b8e049857ffb3c87a',
+    'size' => 94957
+  },
+  'HTML-Parser-3.74.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'ff2df74d5e2b531132baeb1f203260be',
+    'mtime' => '2020-08-30',
+    'sha256' => 'c8eb5e970358dbd42dc274d1a8184e14197cee46e64f49c94b4c5ceb6429afb9',
+    'size' => 4566
+  },
+  'HTML-Parser-3.74.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '370dbcadc3879a0800b0644663d5cdce',
+    'md5-ungz' => 'fdda766ec0b5cd822087fef8d1a3c74a',
+    'mtime' => '2020-08-30',
+    'sha256' => 'eec398d3c7dd980adf402db1dff8c6c69561959eaf7505b339dbe7caae278740',
+    'sha256-ungz' => '443e94a0e250148862e994ed5de9bdc4636465fd72a889f262019668c1d1163a',
+    'size' => 108792
+  },
+  'HTML-Parser-3.75.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '3eae9018255dfa78c38e19ec62b5bd58',
+    'mtime' => '2020-08-30',
+    'sha256' => '596a82fcc7d0777667bcbe89096354b05657895e4fad9dc02a0cf8440297f291',
+    'size' => 4643
+  },
+  'HTML-Parser-3.75.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '65bf65aa8b34b35443e094010f991406',
+    'md5-ungz' => 'e9a2dae0221c6c2f4469df5bd8d70640',
+    'mtime' => '2020-08-30',
+    'sha256' => 'ac6b5e25a8df7af54885201e91c45fb9ab6744c08cedc1a38fcc7d95d21193a9',
+    'sha256-ungz' => '2982d1e9e2badf0b1bebaebef0c1c2e7c6a81c60be3e894f60711f37bab54201',
+    'size' => 120653
+  },
+  'IO-Stringy-2.113.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'ddc2b1a8746363bac1e7f756e7a40e9e',
+    'mtime' => '2020-01-17',
+    'sha256' => '52124688ec2c0c0f39ed59ef519c01883bc98613547c47a839066ebaf16e2c2c',
+    'size' => 19684
+  },
+  'IO-Stringy-2.113.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '3a15654c88c6056e5857f80e615fa171',
+    'md5-ungz' => '8d342e14ead323e83923c3b1a91ca2f9',
+    'mtime' => '2020-01-17',
+    'sha256' => '51220fcaf9f66a639b69d251d7b0757bf4202f4f9debd45bdd341a6aca62fe4e',
+    'sha256-ungz' => '866a366e73559e2b3de9608efe5fd2dd5483f9de76ef7243b6849af6c875c50e',
+    'size' => 47755
+  },
+  'Lingua-Sentence-1.100.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '23ed638423d18b132498c681da9355af',
+    'mtime' => '2017-02-26',
+    'sha256' => '0ba3d0745c505918c9715d249827686088a02cf3054025768d106c685c796c47',
+    'size' => 20510
+  },
+  'Lingua-Sentence-1.100.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'a90cb18519b86851113aeef8171c8d2e',
+    'md5-ungz' => '8b1a43fd7e9d92b2e2a9a225eba0326e',
+    'mtime' => '2017-02-26',
+    'sha256' => 'fd48def244b882ccc02510ebfc9aea2b57f55a6c47caf824b95d5ac644c53845',
+    'sha256-ungz' => '2714e6f4c9ebf61e5ad03608e3aae6570c834f816275bb91486842815d7758c9',
+    'size' => 55667
+  },
+  'MIME-Base64-3.16.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'aab1e156cd20942fd4d7933cf72659a1',
+    'mtime' => '2020-09-27',
+    'sha256' => '6ac077b9039034e463fcfcbcf54262988f24ec65ce61db6d552d78574b500a61',
+    'size' => 3456
+  },
+  'MIME-Base64-3.16.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '58a62a2ddd42999d8446d93c8badc8a2',
+    'md5-ungz' => '69b1f7b80d0571d38e9ae2e6ab0b4a2c',
+    'mtime' => '2020-09-27',
+    'sha256' => '77f73d6f7aeb8d33be08b0d8c2617f9b6c77fb7fc45422d507ca8bafe4246017',
+    'sha256-ungz' => '398f72693437e15e6e59d3759ba04a470e962d3faa5b6420e41d66b40850daac',
+    'size' => 32767
+  },
+  'Mail-Sender-0.903.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '89d13c6f03d5bd2073bd73b52ac3d368',
+    'mtime' => '2016-11-17',
+    'sha256' => '1ff47ecec4c5986f65a82c05a62a4ef627e608f553606b12392587a655d1d98a',
+    'size' => 18550
+  },
+  'Mail-Sender-0.903.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '56f391635683d0edf4f992ab9368ed61',
+    'md5-ungz' => '69fc9cd4cf66e6a3b0ee8921b3a2775f',
+    'mtime' => '2016-11-17',
+    'sha256' => '4413eb49f520a8318151811ccb05a8d542973aada20aa503ad32f9ffc98a39bf',
+    'sha256-ungz' => '1df6b1ca2e8fb977a61c0e412360fcec7d7b299461d27c832e828465bd4955cd',
+    'size' => 60499
+  },
+  'Perl-Dist-Strawberry-4.023.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'fc1321799dbdf8527dbdab4e3ef83b18',
+    'mtime' => '2024-04-26',
+    'sha256' => '6793a7878ef21956f6bf88d9594a4f00154066f7fa33b7a5a63c150ff692a105',
+    'size' => 5063
+  },
+  'Perl-Dist-Strawberry-4.023.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '53df5bbb0eb106c50e73cb527ca80d08',
+    'md5-ungz' => 'a04e825c2826981320b0a1d967d00e6b',
+    'mtime' => '2024-04-26',
+    'sha256' => '6f3a4e396fb239bc4f3a3e93304d77c24bab345994d15106d48bac4e2522b31c',
+    'sha256-ungz' => 'af5003b220a949dae843ce30660a57272b80d21172973903effb629328ef302a',
+    'size' => 3000025
+  },
+  'Perl-Dist-Strawberry-4.024.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '726c9c70aa0968d3cf5bed31321e6f16',
+    'mtime' => '2024-05-01',
+    'sha256' => '92af7266a971ea5a34ca649ad772cdb86950c685a7c17eff32bd3b8d55286bff',
+    'size' => 5106
+  },
+  'Perl-Dist-Strawberry-4.024.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '113fc45e9dc88d03c22cb95851499ab5',
+    'md5-ungz' => 'a214cd82cbaf98eea5e60e4310371bca',
+    'mtime' => '2024-05-01',
+    'sha256' => 'bb502a21c716736ed624780bcd3fa0123a4a0507b471ab7328b77e4f8b0dc289',
+    'sha256-ungz' => '8d1069a7cf974fb0d7320a8e4e0f01550da157cfa147030ec522720d48a46304',
+    'size' => 2996805
+  },
+  'Sodium-FFI-0.001.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'a1a01ab85415fceb0aff5f2ba46b2770',
+    'mtime' => '2022-01-21',
+    'sha256' => 'ee889c443a85a6a934ac5e9c76da7a4559c22831d8cf1c79465cd2d75cb06a80',
+    'size' => 2930
+  },
+  'Sodium-FFI-0.001.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '2586455397c65c9ab3f16b65a3008853',
+    'md5-ungz' => '340e8ea0bd7ad633b0ea086f2a87ea95',
+    'mtime' => '2022-01-21',
+    'sha256' => '2829d6fcace3e05b13896d0dc988054debe511fe2562a0ed3459c06eec2daf5b',
+    'sha256-ungz' => '81bba01da8599de13600555f52219a0dfaf4cbd070cba71a158190f66985e83e',
+    'size' => 24261
+  },
+  'Sodium-FFI-0.002.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '527d9704ac595d052867ede1146c195a',
+    'mtime' => '2022-03-02',
+    'sha256' => 'f608b48e41a5e1239fc139f03c4779faea79c0406b7b0803056147fd0d50098c',
+    'size' => 2930
+  },
+  'Sodium-FFI-0.002.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'a3cc3a3744c0fea682700f010e0853c1',
+    'md5-ungz' => 'c7098a2dcc884e993f71f96ee5e14355',
+    'mtime' => '2022-03-02',
+    'sha256' => '840edfef37ab17319851499a7553a1027f07549b1ae6fe5cebb738cfa28ba4c1',
+    'sha256-ungz' => '63e014fc57feecebc7325e0a6499b9dcc98e3d764c72ab6ed51082dd058e4863',
+    'size' => 27221
+  },
+  'Sodium-FFI-0.003.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '8e47f7750ef3e7d33b6ec690f02deb7d',
+    'mtime' => '2022-03-03',
+    'sha256' => '677341354411456c17ecce43fe51a98b7ec057abede5c4803fc75e692edc36f6',
+    'size' => 2896
+  },
+  'Sodium-FFI-0.003.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '94938cc12a82817d8fd1257c0e83f29a',
+    'md5-ungz' => '1e09ac8f6480cb63434196c38093a810',
+    'mtime' => '2022-03-03',
+    'sha256' => '72450976f1a2e12a82f0c6ce732de3bcd16bf1aea77aad282ac9bac1916857fa',
+    'sha256-ungz' => 'aca8fd9adc3b91a2edeae0058e7d8fc0129b50737ccdc0663385fee81f3165b4',
+    'size' => 28269
+  },
+  'Sodium-FFI-0.004.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'd7de33ab9080438de3277a277358737d',
+    'mtime' => '2022-03-04',
+    'sha256' => 'ad67129d73cfadb00b08f7965b43103bc98b1a760844cdfef1107302d65519d4',
+    'size' => 2896
+  },
+  'Sodium-FFI-0.004.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'dd6cfb390266e2859c3d46be01aae2d8',
+    'md5-ungz' => 'c832b97151ee301b4ec0a2d419c4bf42',
+    'mtime' => '2022-03-04',
+    'sha256' => '7ea9b25653fa0ec7ae86c971875e1df78b141116e343ff69f814c83a386b7867',
+    'sha256-ungz' => '96545146e26a29ea281d69eda2efcc9c25a651651146d0e00a27a41df121c15d',
+    'size' => 29163
+  },
+  'Sodium-FFI-0.005.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '16f639938716fd6b64d530b19adaea18',
+    'mtime' => '2022-03-04',
+    'sha256' => 'c827e841df348c209a255e5ce40d00d9b9f1174e3a8beae0adad57042b1d124e',
+    'size' => 2896
+  },
+  'Sodium-FFI-0.005.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'c0eb2c007daefb72a6a8acdd3936ae6f',
+    'md5-ungz' => '2aae706963f24ba9de345557bf41520f',
+    'mtime' => '2022-03-04',
+    'sha256' => '04a23e1736eb04232cec7b353026f746eae2f057bb21c99fb46c639983e1bcad',
+    'sha256-ungz' => '0899aef13f6a85ee87feb3b4823e68285e51594aae57cf93ab85ff0fb1420ab1',
+    'size' => 30113
+  },
+  'Sodium-FFI-0.006.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'e12c860dc82b52005a152b43910c4c30',
+    'mtime' => '2022-03-06',
+    'sha256' => '170366d7378d5b740b889eee1bf4aecdb6257d2bbe7ef2d53f12f0469ad630f5',
+    'size' => 2896
+  },
+  'Sodium-FFI-0.006.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'fca4430bed8a2998990528dd9487adda',
+    'md5-ungz' => '084c5b1db0acb0d9cd62fc098d36806c',
+    'mtime' => '2022-03-06',
+    'sha256' => 'ee6f4c07d543647611682d2fe37feec09c5912ab13d2cedd9fa8957a30565f9b',
+    'sha256-ungz' => 'fef9999d217c64b39d7ba3c480b1aadcc6f477ea692018b4a49eb0a87f8c5540',
+    'size' => 32536
+  },
+  'Sodium-FFI-0.007.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'd9ecca898890ab7db262d939b90bfb90',
+    'mtime' => '2022-05-14',
+    'sha256' => '748dd2593a277b1ed6ed47aa6ee1d68c4f731517c4f9915a8397938d6e42253d',
+    'size' => 2976
+  },
+  'Sodium-FFI-0.007.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'c3b29faba46ec22ae0eaad5d05785b59',
+    'md5-ungz' => 'cea2e0030c9db555c098e9b222fb2604',
+    'mtime' => '2022-05-14',
+    'sha256' => '576fcae6c286a7fe0107c25b868689e566c8fe835f168539826a1b4f6351a631',
+    'sha256-ungz' => '701b6bc8630d1446f9e8fb68c74a46f1fc074c7cefa63fbac151a87c7558f6c4',
+    'size' => 34153
+  },
+  'Sodium-FFI-0.008.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '6dc65c6d6679c52ebb2171ccd415bd2f',
+    'mtime' => '2023-01-10',
+    'sha256' => '80e856636bc70769b5ad581a195de1cb871d42b719adbb717023b4b63dfcb318',
+    'size' => 3061
+  },
+  'Sodium-FFI-0.008.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '20ae94236353d9d7e1ce24e0de35ba13',
+    'md5-ungz' => '78edf53237339e01f2b97d9db22f0861',
+    'mtime' => '2023-01-10',
+    'sha256' => '62b587e9705c292552eaa288828faa6464136293cccebfe70a3db31e1b30193d',
+    'sha256-ungz' => '79c541fd8ebfd6774e71809731ea66c9b909105d5d3fc56df3d004f7d91062c4',
+    'size' => 34227
+  },
+  'Sodium-FFI-0.009.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '5d41d8dcdca76b8e024a0b2c9d99dfc2',
+    'mtime' => '2023-04-08',
+    'sha256' => '7643260aed996a69b9daa90f745d348adb15f657e03bb3c99cf5ec85d5092c1b',
+    'size' => 3104
+  },
+  'Sodium-FFI-0.009.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '725ff936f545125f6f6a23aed67b9841',
+    'md5-ungz' => 'bde1664dbd670ce808c02c4d00fe79e9',
+    'mtime' => '2023-04-08',
+    'sha256' => '48cc9f2291c48a05cda33b368e9185efbf4eaab389e488241b85d84804abca7e',
+    'sha256-ungz' => 'c3f7f6679f897648afcba8396f45bee32e80cbe457f3a300f72f2cfea39546a9',
+    'size' => 34878
+  },
+  'Test-Spelling-0.25.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '69a36e86483a3530414de83ff30f709f',
+    'mtime' => '2019-05-29',
+    'sha256' => '8d28428d59940207aee073eb0fb67132526afb77d80e053da9d756ad38aac0cc',
+    'size' => 18852
+  },
+  'Test-Spelling-0.25.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '5267be55736620cf8c45765e346a58cc',
+    'md5-ungz' => '23092cf582b451366b0240cc6a114dca',
+    'mtime' => '2019-05-29',
+    'sha256' => '38c659f03a4d7362e16832a3489d17f86a2ea36471d335e17ce323457df5bc60',
+    'sha256-ungz' => 'a9b8be1a73292ae82baf0df984420212276d561449585b241b0eec20434d13c8',
+    'size' => 29273
+  },
+  'UV-1.000008.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '40d31f3e6dcce7c211b5f80c7be360f9',
+    'md5-ungz' => '45d215d9192e4506d7bc964e24680a37',
+    'mtime' => '2018-04-21',
+    'sha256' => '8860b3be5f2a927806a436ca7ef9be3d49acdb996729d1c94a8c7a5c57febac7',
+    'sha256-ungz' => '05294b58145c6883b20a7c64eefa3afe39249e9c0e17dacba91a251bf2211a18',
+    'size' => 103311
+  },
+  'UV-1.000009.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'eb399093e259bd9497df14bf147b277a',
+    'mtime' => '2019-02-07',
+    'sha256' => 'c58a63151732397c84213e301b08641adef865412f66faedd06555c18d4b795a',
+    'size' => 23175
+  },
+  'UV-1.000009.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '690e8c1196c5a516dffe3b7de4d44b16',
+    'md5-ungz' => '01767e75ee5193549612049fc2e7ac6d',
+    'mtime' => '2019-02-07',
+    'sha256' => '392a165bf765fbf77675519cd8e816f6c8a59c79ce3be66f3a3c01cc85cc01e2',
+    'sha256-ungz' => '47ca6c4a8c6810e4dcdf9cbc226dff9457ec4fb721a8f5469a937497b5565f9d',
+    'size' => 104142
+  },
+  'UV-Util-1.000.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'b16db69be9a98dfb1fcaf10c8c8b58f5',
+    'mtime' => '2018-04-06',
+    'sha256' => '9ffae5166237f975077e4f464566c99965902de0b99222688f3610132eeddce4',
+    'size' => 18413
+  },
+  'UV-Util-1.000.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '6c48edf1d0592acab7cc0646aa4ca70a',
+    'md5-ungz' => '1b340233fe811b960e3eadb883e829df',
+    'mtime' => '2018-04-06',
+    'sha256' => 'ff9d5c7af0050e8867b18d67d4e0210b6f7cd6ab31ae3d5ccd008050b3b2fdfb',
+    'sha256-ungz' => '523202de3be45a35a58472315f735598f213b3ad1af1998548c6c2f09e8650a9',
+    'size' => 74149
+  },
+  'WWW-Salesforce-0.303.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'e643eec6b96c646d17298ef59dc5060a',
+    'mtime' => '2017-10-07',
+    'sha256' => '633873371292f96c8196ab70a7233fa341851cb8cdc77288449b43b96a4a58e0',
+    'size' => 22514
+  },
+  'WWW-Salesforce-0.303.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '0abfaa3679d2af0c13c88c1913187b79',
+    'md5-ungz' => '2b72c75124cdd4133cf9cea6c9465856',
+    'mtime' => '2017-10-07',
+    'sha256' => 'c49af183d238b267ba5abf51f01301d646e9dc1ffcab65b7bcb525dd86a671ab',
+    'sha256-ungz' => '20378bcaeabb2b922340edd1591e6fdc85393b82c637b3b685d6003420d691ed',
+    'size' => 47436
+  },
+  'WWW-Salesforce-0.304.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '030b9da499850779385a18642a02a09e',
+    'mtime' => '2021-09-10',
+    'sha256' => 'cb908cd479becabb9478e3244930d4ed42a608643103da688882e1438d5238e1',
+    'size' => 4134
+  },
+  'WWW-Salesforce-0.304.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'a5f6da38aabf2377075989008840a67c',
+    'md5-ungz' => '27b20a317a03ba4edaf707c1cfeffd40',
+    'mtime' => '2021-09-10',
+    'sha256' => '5019f9a4f272a57febe8064061319a0db59591a180d12fddda0fdb73228e4ede',
+    'sha256-ungz' => 'a01d2c132eb42c7255e8edeb2cd4074d9b2843484fbee07a1c2ab7a9a61a1f12',
+    'size' => 44236
+  },
+  'WWW-Shorten-0rz-0.074.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '4ba3b82f6db18df761090684cbd5f252',
+    'mtime' => '2016-05-25',
+    'sha256' => '6d618c0e931d759540ff9e6d01e06eb71295a62557673c1414834763691a2982',
+    'size' => 17402
+  },
+  'WWW-Shorten-0rz-0.074.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '8c352b3ae8ed97b36d99b5700b371b89',
+    'md5-ungz' => '62db4fb85688bf443a2b95b63cac3ad4',
+    'mtime' => '2016-05-25',
+    'sha256' => '861006d51d9f574ea999b9669556b282f1430e5c3af86ee5de1a1a92b52e25e6',
+    'sha256-ungz' => '326bcef414a469e1b05d55745e811b686bc41af58676318fe6bd57b01e3e0889',
+    'size' => 18921
+  },
+  'WWW-Shorten-3.093.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'd633484bb3017b3b5602e66104e166fa',
+    'mtime' => '2016-03-25',
+    'sha256' => 'e33d767a38eff4eddd3e791f6a8fbbd8238fd9d3e92ac5139304850fe920f713',
+    'size' => 3860
+  },
+  'WWW-Shorten-3.093.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '44bfbdd42ed459bf1e87291202ed35cf',
+    'md5-ungz' => '31859b0cfa59dfc79eea036977e3d03c',
+    'mtime' => '2016-03-25',
+    'sha256' => 'cbf28d079bfc1a96f789e84b3e1eabb77b1665131eb1f2dc73fb24c1b9502c3b',
+    'sha256-ungz' => '051590b4511a103e5e4e701ae1cfeba345e4607c87cb78a64d631f1b090df130',
+    'size' => 22669
+  },
+  'WWW-Shorten-3.094.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '93361b6a6f0ad92ac16e4dec790d6268',
+    'mtime' => '2021-03-12',
+    'sha256' => '4fd4ea3a35d6a7aeea15f8936c9c14e8d12b3803d35d65285a4687b61546662b',
+    'size' => 4702
+  },
+  'WWW-Shorten-3.094.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'fe46d8f36b643c0f0a6d70d4f73400d5',
+    'md5-ungz' => '4b249262c009f959086f7a76c8e83b74',
+    'mtime' => '2021-03-12',
+    'sha256' => 'e9a4e713d08c85b74b28157a367494da90f0dc524e680522ab26173e0167f888',
+    'sha256-ungz' => 'd0738a082ccc66ef92ba91260db11256cc22c28ece061a9c3c8cafc2f6978e73',
+    'size' => 25651
+  },
+  'WWW-Shorten-5gp-1.030.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'f8aac4cc09d7ce99c75735b3bda879fe',
+    'mtime' => '2016-08-20',
+    'sha256' => '4bac22deed1c6b3396db8aab372f401135c726628f6f4ba5269d400c3d4f1448',
+    'size' => 18013
+  },
+  'WWW-Shorten-5gp-1.030.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'bb3e513298c6e71f7423ac7ea8ccacc6',
+    'md5-ungz' => '107eec7833cdcfa50c45317f3f566fe0',
+    'mtime' => '2016-08-20',
+    'sha256' => '520c05b1b51c1518c9ce8e1bd1372b3b55200419507d54d4a3ec4b6e99d4050c',
+    'sha256-ungz' => 'b888d837736729e4e6519ead74525fb51fab3aad281f7f503845d2d89e910dd3',
+    'size' => 18683
+  },
+  'WWW-Shorten-Bitly-2.001.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'be39b4ddc1a34bb35f7c9307728d3ffb',
+    'mtime' => '2017-02-07',
+    'sha256' => 'abe2e7aab5e73bdeb7bdba118e5e63dc16bb400da79430b44a0ecf4f1e8f9799',
+    'size' => 18833
+  },
+  'WWW-Shorten-Bitly-2.001.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '83f5cc7ad461298d1ef93a78614d6e53',
+    'md5-ungz' => '8f545657d34338c77c5b17d8561c876b',
+    'mtime' => '2017-02-07',
+    'sha256' => 'adda43500d1051b12f30417d60b611f7ba11045cfb76c82c8a012a0b8c0bf518',
+    'sha256-ungz' => 'd01289b1cc77f54eedef0e3d817197e4c5f40bc5c607a4d8516c1a50ee1793a7',
+    'size' => 28593
+  },
+  'WWW-Shorten-Digg-0.020.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'fa17721bd0e6c0f72199d12e9a9b8cb7',
+    'mtime' => '2016-10-25',
+    'sha256' => '5226870b2f41e06e05a0fa2a88c7ea2894f7f7c353fbaa8518bb6e92210efb2a',
+    'size' => 18268
+  },
+  'WWW-Shorten-Digg-0.020.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'd3810c5fa1e2e7ffa45034c584ce785d',
+    'md5-ungz' => '6118bd91a9d1a0de297775f22be88bd9',
+    'mtime' => '2016-10-25',
+    'sha256' => 'f3bb01a1a477dc0394e90ceb72785c646088f253ca9ee8db63147a9e61aa072d',
+    'sha256-ungz' => 'e52562c693da01651b878e62515c7512a16f7fa280c1aaf7c55531333516215e',
+    'size' => 17093
+  },
+  'WWW-Shorten-Googl-1.100.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '8503c750eab613aee0bc9d11ebd5728a',
+    'mtime' => '2016-04-24',
+    'sha256' => '732c90139ea6bae3f3343f5065409e511e129891854bd6b6469ba02bf17c3015',
+    'size' => 2519
+  },
+  'WWW-Shorten-Googl-1.100.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '058dc099bfa2afaaee2e3097038ea900',
+    'md5-ungz' => 'f3607772ebea0ed411dbbbe2cabd2db1',
+    'mtime' => '2016-04-24',
+    'sha256' => '0bae756c2b9592a832b1d5e8170aea4fe7b0f65db0089991d9fb813f33e0ab6d',
+    'sha256-ungz' => '40c6a093cd506de353b88becbb3f554c2e3e35b0edd1c69037a7713e0ee29e25',
+    'size' => 17658
+  },
+  'WWW-Shorten-IsGd-0.005.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '394d6a1b0fdf69d03d54761ed4468e5e',
+    'mtime' => '2017-02-07',
+    'sha256' => '49f23e5cf8be36624b41a460daec8891dfa67c200306835e169caf51b338582e',
+    'size' => 18413
+  },
+  'WWW-Shorten-IsGd-0.005.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '84ebc4b01e45aa923357675394d459fd',
+    'md5-ungz' => '8f6a93802bbe7e09ddfa83e83aa176df',
+    'mtime' => '2017-02-07',
+    'sha256' => '7a6276ccb8b0a792d75a2863fbbc770375cf52aa5f223f4acff80718ac531528',
+    'sha256-ungz' => '263b5c9bafcfd705eee505127afceae31d39928e22f3a7ff403ae0e763f1b729',
+    'size' => 18950
+  },
+  'WWW-Shorten-NotLong-9.992.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'b17d48c76489079d9327670e3f7ae856',
+    'mtime' => '2016-03-16',
+    'sha256' => 'b14b2a82c3faa5c85ab096512087c9ff24e02d1e7f5b47abf6c4cb28fcc6a4e3',
+    'size' => 1958
+  },
+  'WWW-Shorten-NotLong-9.992.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'e7b6d1fbb3f7ce1284ab9e502955db64',
+    'md5-ungz' => '7e09f110500bfdfadde0c1e5ea8f80d7',
+    'mtime' => '2016-03-16',
+    'sha256' => '5d6ff42c4879c8415b6bff2d9dfd7e9c30c172a28355c4b85e13e95603fa950c',
+    'sha256-ungz' => 'ac3e0b71bb6d0505aa7a929ae52d94a356b415cec2f5ade063ef89243d61a87d',
+    'size' => 10769
+  },
+  'WWW-Shorten-OneShortLink-9.991.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '5abee51b988c4dca46626cb962864bb3',
+    'mtime' => '2016-03-12',
+    'sha256' => '8a2531dd29fd04d0838ed526d575ff4ec365cec21a274807d405466346d0cec7',
+    'size' => 1378
+  },
+  'WWW-Shorten-OneShortLink-9.991.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '0700334616fd8e287583ad1c02deea1f',
+    'md5-ungz' => 'ba258f57b7dc70167aa95bce72827861',
+    'mtime' => '2016-03-12',
+    'sha256' => '4f668fc0698ff44860736cc969f5851d005ab46fd5e83a42c156278eb11e060d',
+    'sha256-ungz' => '20f39d8a47ac3e6cfb44d58b82598106c8f89dfea51cfd985b6d67e3b6d14998',
+    'size' => 8974
+  },
+  'WWW-Shorten-Shorl-2.101.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'd64f56e941ed59364352e286eb0c6f85',
+    'mtime' => '2016-03-16',
+    'sha256' => '2d12b8d05fd40b386712f5f2b8734dd844b4900c27e9cbf1c14f8be880382392',
+    'size' => 1967
+  },
+  'WWW-Shorten-Shorl-2.101.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '1c6bbf721ef8c27c14eb2847df9dfc1d',
+    'md5-ungz' => '7784abf93a9485101c1a8d83f619f75b',
+    'mtime' => '2016-03-16',
+    'sha256' => 'd37dc9183ab1bcb04c8b3ad12080e3f1abbe521799f6de4899122563ab154ad4',
+    'sha256-ungz' => '3f729b73822b40e757b49eaea7f5154ec8cd83d357f2df39a88c78d44708c2d7',
+    'size' => 12586
+  },
+  'WWW-Shorten-SnipURL-2.023.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '631f404480de7ea5f3762c333bda4583',
+    'mtime' => '2017-02-07',
+    'sha256' => 'acb26ccf75eca726dcb22ad7a9e429917cb908faff3a203ed9146dad991af1fb',
+    'size' => 18289
+  },
+  'WWW-Shorten-SnipURL-2.023.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '59e905895a8e73fa11d1b258b4b22d6e',
+    'md5-ungz' => '27e7ff05d9140299623a9bab76ffccdc',
+    'mtime' => '2017-02-07',
+    'sha256' => '276cffa7dd08ba94de212b6bc33bf450cb506a104be96a72c74b8d8c9534ad03',
+    'sha256-ungz' => 'a86e3aef605b29ea904e67ec972770fae53321cff87319506b5eebe9c3e9ffba',
+    'size' => 21380
+  },
+  'WWW-Shorten-VGd-0.005.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'a6cb52e45015a828760ad895dad0c220',
+    'mtime' => '2017-02-07',
+    'sha256' => '9fc9eb96b03fd8c98836e02c06a48d20664d946dbd892ae4a745a5a4477227c3',
+    'size' => 18401
+  },
+  'WWW-Shorten-VGd-0.005.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'c72b2330cb03cc2596880dd93a973103',
+    'md5-ungz' => '1faddb16d92ac1b99434b937d6c2b190',
+    'mtime' => '2017-02-07',
+    'sha256' => 'df875d2a7574b1d43ef8ca792084f38035322874114551bef0e975fc95d20861',
+    'sha256-ungz' => '8df71c8715d49f3c3e25458c62b3daa94e81845b287be772d81308ed7164dba8',
+    'size' => 20772
+  },
+  'WWW-Shorten-Yourls-1.001.meta' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => '36b40222647f5dd34508ea37553a09b9',
+    'mtime' => '2017-02-09',
+    'sha256' => '536d7d7ed4138cd6863b55488accd41190147cca066f1c696c8fc8bea15e68c6',
+    'size' => 18872
+  },
+  'WWW-Shorten-Yourls-1.001.tar.gz' => {
+    'cpan_path' => 'C/CA/CAPOEIRAB',
+    'md5' => 'ffb9e9fc6f90d59a67f1404a7eccef8d',
+    'md5-ungz' => 'e3c60919e946d607fbed7cd332520d05',
+    'mtime' => '2017-02-09',
+    'sha256' => '8a4b4963b06c7bf8ea8c9e4ea3850c0ed3f54cde3c795d76895d3e12b94363de',
+    'sha256-ungz' => 'a670560ec8172af67c687e434346e7954df626ac15c52f0b4052564ebf030473',
+    'size' => 27046
+  }
+};
+__END__
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE14V1RDickZ2Obau6d1dhJakF8boFAmYxkkUACgkQd1dhJakF
+8boQkQ//Z20vmvUCgs3jTF3KJX5Fbv+2FKDY6Tik66TiFFn+l4CEZbc355dzbXkZ
+2EcnKICsvUM8BU+N3IMnPhg9uf+3xNy5NtUoeka/k3i0uPjuFnNzns4F5wFAucRw
+mqqYBMS+DYA5ortYZe/7kC21BUXkyE6yrZl692yVrlKahh5gLjxve0ka6iE1NXiP
+VgwIaCGEPrmtOGz9wCbmaQS+FDkyujyOl+F8XnFPn7hoGPee6uh0hwWbjlTzNBcr
+cd97RnG30RI7xj+ds/d4c80aDBCB92mY66pGmo69u83vev1rz7pf2IPSeSPp80BB
+NDejvoVhWmauS3D4LwmRpLuySL80jCD23mZPvpUWyJB/DiCz/mV40sXRwRguoC1d
+oIHcT2PlAXzEXramIHRY7Tn6Y6TsMW0fBGJe3mvyV0Idgvi4OggS202e7emiQpAw
+7LTB0Ye6SZIH2Vh1t41ffbW2yyV9bxDl5M4VAsdN3GU7Bp9ibOHjIWaET+/FsamR
+T7p710kVtcjmsX3NEDjDCJ1zTkSQEXwy/EDKPuVWcuvNWNobY1GX6+shlQd2Y9/z
+PPPlwvqEPwD8pjFb2A10pPteRMdC12VdXpUw8Zzv+gkNTRqsUgCi9JUHtyCezO+d
+tzbFJEpckCfddEMX6LlgooRx++zubZT+ncz9UP0NsleYGiPelw4=
+=Ycpw
+-----END PGP SIGNATURE-----
